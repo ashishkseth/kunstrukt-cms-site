@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Kunstrukt CMS</title>
+    <meta
+      name="description"
+      content="Privacy Policy for the Kunstrukt CMS mobile application operated by Spatial Kunstrukt India LLP."
+    />
+    <meta name="theme-color" content="#0d2149" />
+    <link rel="icon" type="image/png" href="../assets/kunstrukt-logo.png" />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="../" aria-label="Kunstrukt CMS Home">
+          <img
+            class="brand__logo"
+            src="../assets/kunstrukt-logo.png"
+            alt="Kunstrukt India"
+            width="502"
+            height="138"
+          />
+          <span class="brand__tag">CMS</span>
+        </a>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="../">Overview</a></li>
+            <li><a href="./" aria-current="page">Privacy</a></li>
+            <li><a href="../support/">Support</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="doc-hero">
+        <div class="container--doc">
+          <p class="doc-hero__eyebrow">Legal &amp; Data Protection</p>
+          <h1>Privacy Policy</h1>
+          <p>
+            How Spatial Kunstrukt India LLP collects, uses, stores, and protects
+            information in the Kunstrukt CMS mobile application.
+          </p>
+        </div>
+      </section>
+
+      <section class="doc-body">
+        <div class="container--doc">
+          <article class="doc-card">
+            <span class="doc-meta">Effective date: December 31, 2026</span>
+
+            <p>
+              <strong>Kunstrukt CMS</strong> is a business-to-business
+              construction attendance and site reporting application operated by
+              <strong>Spatial Kunstrukt India LLP</strong> (“we”, “us”, or
+              “our”). This Privacy Policy describes how we handle personal
+              information when you use the Kunstrukt CMS iOS and Android
+              applications.
+            </p>
+
+            <div class="callout">
+              <strong>Key summary:</strong> We do <strong>not</strong> sell your
+              data, display advertisements, or track you across other apps or
+              websites. Location is checked <strong>only</strong> while you
+              actively check in or check out — never in the background.
+            </div>
+
+            <h2>1. Information We Collect</h2>
+            <p>
+              Accounts are provisioned by your organization’s administrator.
+              When you sign in and use Kunstrukt CMS, we process only the data
+              needed for workforce attendance and construction site reporting:
+            </p>
+
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Category</th>
+                    <th scope="col">Examples</th>
+                    <th scope="col">Purpose</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Contact Info</strong></td>
+                    <td>Full name, work email address</td>
+                    <td>Account authentication, team directory, and invitations</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Identifiers</strong></td>
+                    <td>User ID, organization (tenant) ID, project ID</td>
+                    <td>Role-based access control and tenant isolation</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Precise Location</strong></td>
+                    <td>Latitude, longitude, GPS accuracy, timestamp</td>
+                    <td>Foreground verification against approved site geofences at check-in/out</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Photos &amp; User Content</strong></td>
+                    <td>Live attendance selfies, site report photos, notes, labour &amp; progress logs</td>
+                    <td>Attendance evidence and Daily Labour / Progress Reports (DLR/DPR)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2>2. Camera, Photo Library &amp; Location Permissions</h2>
+            <ul>
+              <li>
+                <strong>Camera:</strong> Used solely to capture a live
+                front-camera selfie during check-in or check-out, or to capture
+                a progress photo attached to a daily site report.
+              </li>
+              <li>
+                <strong>Photo Library:</strong> Used only when you explicitly
+                choose an existing image to attach to a daily site report. We do
+                not scan or upload your photo library in the background.
+              </li>
+              <li>
+                <strong>Location (Foreground Only):</strong> Used solely at the
+                moment you take an attendance selfie to verify proximity to an
+                approved work site. Kunstrukt CMS does <strong>not</strong>
+                track your location in the background and does not enable
+                background location modes. (The app bundle includes Apple’s
+                <code>NSLocationAlwaysAndWhenInUseUsageDescription</code> key to
+                satisfy plugin API references, but background location tracking
+                is not requested or performed.)
+              </li>
+              <li>
+                <strong>EXIF Metadata:</strong> Attendance selfies are resized
+                and stamped with a visible date, time, and coordinate watermark
+                with EXIF location metadata stripped before upload.
+              </li>
+            </ul>
+
+            <h2>3. How We Use Information</h2>
+            <ul>
+              <li>Authenticate authorized users and maintain session security.</li>
+              <li>Record daily attendance pairs (one check-in and check-out per India calendar day).</li>
+              <li>Generate Daily Labour Reports (DLR), Daily Progress Reports (DPR), and monthly attendance exports for authorized reviewers.</li>
+              <li>Queue offline entries reliably until connectivity is restored.</li>
+              <li>Prevent duplicate, conflicting, or unauthorized records across organizations.</li>
+            </ul>
+
+            <h2>4. Storage, Security &amp; Offline Protection</h2>
+            <ul>
+              <li>
+                <strong>In transit:</strong> All network requests are encrypted
+                over HTTPS/TLS.
+              </li>
+              <li>
+                <strong>At rest on device:</strong> Offline caches, pending
+                punches, and report drafts are stored inside an AES-GCM
+                encrypted local database whose key is protected by the device
+                Keychain (iOS) or Keystore (Android).
+              </li>
+              <li>
+                <strong>In the cloud:</strong> Attendance selfies and site
+                report data are stored in private, tenant-isolated backend
+                infrastructure powered by Supabase with row-level security
+                policies restricting access to authorized members of the same
+                organization.
+              </li>
+              <li>
+                <strong>No third-party ad SDKs:</strong> Kunstrukt CMS does not
+                include advertising networks, data brokers, or cross-app
+                tracking SDKs.
+              </li>
+            </ul>
+
+            <h2>5. Data Sharing</h2>
+            <p>We share data only in these limited circumstances:</p>
+            <ul>
+              <li>
+                <strong>Within your organization:</strong> Authorized HQ
+                administrators, project managers, and assigned reviewers in your
+                organization can access attendance and report records in
+                accordance with their assigned role.
+              </li>
+              <li>
+                <strong>Service providers:</strong> Managed cloud database,
+                authentication, and private file storage providers (such as
+                Supabase) acting strictly on our behalf to operate the service.
+              </li>
+              <li>
+                <strong>User-initiated exports:</strong> When an authorized user
+                exports and shares a PDF or XLSX report using the device share
+                sheet.
+              </li>
+              <li>
+                <strong>Legal compliance:</strong> When required by applicable
+                law, court order, or lawful government request.
+              </li>
+            </ul>
+
+            <h2>6. Data Retention &amp; Deletion</h2>
+            <p>
+              Attendance records, selfies, and project reports are retained as
+              part of your organization’s operational records for as long as
+              required by the organization or applicable employment and
+              statutory laws.
+            </p>
+            <p>
+              Because Kunstrukt CMS accounts are managed by organization
+              administrators outside the app, there is no self-service in-app
+              account deletion button. To request account deactivation, data
+              access, correction, or deletion, please contact your organization
+              administrator or email us at
+              <a href="mailto:support@kunstrukt.in">support@kunstrukt.in</a>. We
+              will coordinate with the relevant organization administrator and
+              respond promptly.
+            </p>
+
+            <h2>7. Your Rights</h2>
+            <p>
+              Subject to applicable law (including India’s Digital Personal Data
+              Protection Act, 2023), you may request access to your personal
+              data, correction of inaccurate records, or deletion of personal
+              data that is no longer required for legal or contractual purposes.
+            </p>
+
+            <h2>8. Children’s Privacy</h2>
+            <p>
+              Kunstrukt CMS is intended strictly for workplace use by authorized
+              adults and is not directed to individuals under 18 years of age.
+              We do not knowingly collect personal information from children.
+            </p>
+
+            <h2>9. Changes to This Policy</h2>
+            <p>
+              We may update this Privacy Policy as the app evolves. Any updates
+              will be posted on this page with an updated effective date.
+            </p>
+
+            <h2>10. Contact Us</h2>
+            <p>
+              For privacy questions, security concerns, or data requests,
+              contact:
+            </p>
+            <ul>
+              <li>
+                <strong>Organization:</strong> Spatial Kunstrukt India LLP
+              </li>
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:support@kunstrukt.in">support@kunstrukt.in</a>
+              </li>
+              <li>
+                <strong>Website:</strong>
+                <a href="https://www.kunstrukt.in/" rel="noopener noreferrer"
+                  >https://www.kunstrukt.in/</a
+                >
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p style="margin: 0">
+          &copy; 2026 Spatial Kunstrukt India LLP. All rights reserved.
+        </p>
+        <ul class="footer-links">
+          <li><a href="../">Overview</a></li>
+          <li><a href="../support/">Support</a></li>
+          <li>
+            <a href="https://www.kunstrukt.in/" rel="noopener noreferrer"
+              >kunstrukt.in</a
+            >
+          </li>
+          <li><a href="mailto:support@kunstrukt.in">support@kunstrukt.in</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashishkseth.github.io/kunstrukt-cms-site/sitemap.xml
